@@ -1,0 +1,98 @@
+[http]
+bind_address = "0.0.0.0"
+port = 8080
+
+[database]
+url = "postgres://postgres:password@localhost:5432/iot_gateway"
+max_connections = 10
+
+[plugins]
+directory = "./plugins"
+enabled = ["modbus", "opcua", "mqtt"]
+
+[stream]
+window_size_seconds = 5
+window_slide_seconds = 5
+window_ttl_seconds = 300
+
+[[devices]]
+id = "plc-001"
+name = "生产线PLC #1"
+protocol = "modbus"
+host = "192.168.1.100"
+port = 502
+
+[[devices.tags]]
+name = "温度"
+address = "HR:100"
+data_type = "float"
+unit = "°C"
+read_interval_ms = 1000
+
+[[devices.tags]]
+name = "压力"
+address = "HR:102"
+data_type = "float"
+unit = "bar"
+read_interval_ms = 1000
+
+[[devices.tags]]
+name = "运行状态"
+address = "C:10"
+data_type = "bool"
+read_interval_ms = 500
+
+[[devices]]
+id = "sensor-001"
+name = "温湿度传感器 #1"
+protocol = "mqtt"
+host = "192.168.1.101"
+port = 1883
+
+[devices.extra]
+qos = "1"
+keep_alive = "60"
+
+[[devices.tags]]
+name = "温度"
+address = "sensors/sensor-001/temperature"
+data_type = "float"
+unit = "°C"
+read_interval_ms = 2000
+
+[[devices.tags]]
+name = "湿度"
+address = "sensors/sensor-001/humidity"
+data_type = "float"
+unit = "%"
+read_interval_ms = 2000
+
+[[devices]]
+id = "robot-001"
+name = "工业机器人 #1"
+protocol = "opcua"
+host = "192.168.1.102"
+port = 4840
+
+[devices.extra]
+security_policy = "None"
+
+[[devices.tags]]
+name = "轴1角度"
+address = "ns=2;s=Axis1/Position"
+data_type = "float"
+unit = "deg"
+read_interval_ms = 500
+
+[[devices.tags]]
+name = "轴1速度"
+address = "ns=2;s=Axis1/Velocity"
+data_type = "float"
+unit = "deg/s"
+read_interval_ms = 500
+
+[[devices.tags]]
+name = "运行模式"
+address = "ns=2;s=Controller/Mode"
+data_type = "int"
+read_interval_ms = 1000

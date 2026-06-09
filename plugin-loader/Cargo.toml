@@ -1,0 +1,12 @@
+[package]
+name = "plugin-loader"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+gateway-core = { workspace = true }
+libloading = "0.8"
+serde = { workspace = true }
+tracing = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }

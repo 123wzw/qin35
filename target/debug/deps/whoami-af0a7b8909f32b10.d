@@ -1,0 +1,15 @@
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\whoami-af0a7b8909f32b10.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\api.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\arch.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\conversions.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\desktop_env.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\fallible.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\language.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os\windows.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\platform.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\result.rs
+
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\libwhoami-af0a7b8909f32b10.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\api.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\arch.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\conversions.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\desktop_env.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\fallible.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\language.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os\windows.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\platform.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\result.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\api.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\arch.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\conversions.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\desktop_env.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\fallible.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\language.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\os\windows.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\platform.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\whoami-1.6.1\src\result.rs:

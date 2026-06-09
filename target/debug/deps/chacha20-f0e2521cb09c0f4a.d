@@ -1,0 +1,12 @@
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\chacha20-f0e2521cb09c0f4a.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\variants.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\rng.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\../README.md C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\soft.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\avx2.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\sse2.rs
+
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\libchacha20-f0e2521cb09c0f4a.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\variants.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\rng.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\../README.md C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\soft.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\avx2.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\sse2.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\variants.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\rng.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\../README.md:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\soft.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\avx2.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\chacha20-0.10.0\src\backends\sse2.rs:

@@ -1,0 +1,16 @@
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\uuid-90477cade1b50089.d: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\macros.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\builder.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\non_nil.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\parser.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\fmt.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\timestamp.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\v4.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\rng.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external\serde_support.rs
+
+D:\标注项目\hbiaozhu\0601\qin35\target\debug\deps\libuuid-90477cade1b50089.rmeta: C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\lib.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\macros.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\builder.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\error.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\non_nil.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\parser.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\fmt.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\timestamp.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\v4.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\rng.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external.rs C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external\serde_support.rs
+
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\lib.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\macros.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\builder.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\error.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\non_nil.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\parser.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\fmt.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\timestamp.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\v4.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\rng.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external.rs:
+C:\Users\idea\.cargo\registry\src\rsproxy.cn-e3de039b2554c837\uuid-1.23.2\src\external\serde_support.rs:
